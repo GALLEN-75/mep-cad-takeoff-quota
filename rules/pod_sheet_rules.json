@@ -1,0 +1,395 @@
+{
+  "profile": "SH02-31-2016",
+  "meta": {
+    "name": "裙房/地库图幅归类与算量取图规则",
+    "version": "1.0",
+    "updated": "2026-12-31",
+    "source_project": "样板项目（1#裙房地上 + 地库，2018-11 招标图纸）",
+    "calibration_project": "样板项目（2018-11 招标）",
+    "note": "文件名 → 单体(building) / 专业(role) / 楼层分区(floor_zone) 的归类规则，按 classify 顺序首条命中生效；floor_zone 里的 {1} {2} 取 regex 捕获组。未命中任何规则归入 defaults（其他/其他/-），用 jgcalc.py sheets --check 列出未归类文件。换项目：jgcalc.py sheets --freeze 把本表复制到项目 04_工作/pod_sheet_rules.json，改规则后重跑 jgcalc.py sheets 即可，不改代码。",
+    "defaults": {
+      "building": "其他",
+      "role": "其他",
+      "floor_zone": "-"
+    }
+  },
+  "classify": [
+    {
+      "id": "S-01",
+      "note": "裙房暖通 1P~5P 分区平面（1#商业 / 1商业 两种前缀）",
+      "when": {
+        "regex": "^1#?商业-([1-5]P)-([A-D]{2})\\.dxf$"
+      },
+      "building": "1#裙房地上",
+      "role": "暖通空调",
+      "floor_zone": "{1}（{2} 分区）"
+    },
+    {
+      "id": "S-02",
+      "when": {
+        "eq": "目录、设备表1~4、详图.dxf"
+      },
+      "building": "暖通设备表",
+      "role": "目录/设备表/详图",
+      "floor_zone": "全项目"
+    },
+    {
+      "id": "S-03",
+      "when": {
+        "eq": "主机系统图.dxf"
+      },
+      "building": "1#裙房地上",
+      "role": "暖通空调",
+      "floor_zone": "主机系统图"
+    },
+    {
+      "id": "S-04",
+      "when": {
+        "eq": "说明.dxf"
+      },
+      "building": "1#裙房地上",
+      "role": "暖通空调",
+      "floor_zone": "通用说明"
+    },
+    {
+      "id": "S-05",
+      "when": {
+        "starts": "南区地下车库-B1P(平时平面)"
+      },
+      "building": "地库",
+      "role": "暖通空调",
+      "floor_zone": "B1P（平时平面）"
+    },
+    {
+      "id": "S-06",
+      "when": {
+        "starts": "南区地下车库-B2P(平时平面)"
+      },
+      "building": "地库",
+      "role": "暖通空调",
+      "floor_zone": "B2P（平时平面）"
+    },
+    {
+      "id": "S-07",
+      "when": {
+        "starts": "南区地下车库-JFP"
+      },
+      "building": "地库",
+      "role": "暖通空调",
+      "floor_zone": "JFP（夹层平时）"
+    },
+    {
+      "id": "S-08",
+      "when": {
+        "starts": "南区地下车库-B1P(20161018)"
+      },
+      "building": "地库",
+      "role": "暖通空调",
+      "floor_zone": "B1P（人防）"
+    },
+    {
+      "id": "S-09",
+      "when": {
+        "starts": "EXR-1商业-",
+        "contains": [
+          "照明"
+        ]
+      },
+      "building": "1#裙房地上",
+      "role": "照明",
+      "floor_zone": "{1}",
+      "floor_from": "商业-(\\d+F)照明"
+    },
+    {
+      "id": "S-10",
+      "when": {
+        "starts": "EXR-1商业-",
+        "contains": [
+          "电力"
+        ]
+      },
+      "building": "1#裙房地上",
+      "role": "电力",
+      "floor_zone": "{1}",
+      "floor_from": "电力(\\d+F)"
+    },
+    {
+      "id": "S-11",
+      "when": {
+        "starts": "EXR-1商业-",
+        "contains": [
+          "防雷"
+        ]
+      },
+      "building": "1#裙房地上",
+      "role": "防雷接地",
+      "floor_zone": "屋面"
+    },
+    {
+      "id": "S-12",
+      "when": {
+        "starts": "EXR-1商业-",
+        "contains": [
+          "接地"
+        ]
+      },
+      "building": "1#裙房地上",
+      "role": "防雷接地",
+      "floor_zone": "{1}",
+      "floor_from": "接地(\\d+F)"
+    },
+    {
+      "id": "S-13",
+      "when": {
+        "starts": "EXR-1商业-",
+        "any": [
+          "消防监控",
+          "火灾自动报警"
+        ]
+      },
+      "building": "1#裙房地上",
+      "role": "消防电/火灾报警",
+      "floor_zone": "{1}",
+      "floor_from": "(\\d+F)"
+    },
+    {
+      "id": "S-14",
+      "when": {
+        "eq": "1楼给排水消防平面图-170825.dxf"
+      },
+      "building": "1#裙房地上",
+      "role": "给排水/消防水",
+      "floor_zone": "全楼（平铺）"
+    },
+    {
+      "id": "S-15",
+      "when": {
+        "starts": "1商业(喷淋)"
+      },
+      "building": "1#裙房地上",
+      "role": "给排水/消防水",
+      "floor_zone": "全楼（喷淋，清单未单列）"
+    },
+    {
+      "id": "S-16",
+      "when": {
+        "eq": "1商业-消防系统图.dxf"
+      },
+      "building": "1#裙房地上",
+      "role": "暖通空调",
+      "floor_zone": "消防/防排烟系统图"
+    },
+    {
+      "id": "S-17",
+      "when": {
+        "eq": "1商业-空调水管系统图.dxf"
+      },
+      "building": "1#裙房地上",
+      "role": "暖通空调",
+      "floor_zone": "空调水管系统图"
+    },
+    {
+      "id": "S-18",
+      "when": {
+        "eq": "南区地下车库夹层照明.dxf"
+      },
+      "building": "地库",
+      "role": "照明",
+      "floor_zone": "夹层"
+    },
+    {
+      "id": "S-19",
+      "when": {
+        "regex": "^地下(一层|二层)照明"
+      },
+      "building": "地库",
+      "role": "照明",
+      "floor_zone": "地下{1}"
+    },
+    {
+      "id": "S-20",
+      "when": {
+        "regex": "^地下夹层照明"
+      },
+      "building": "地库",
+      "role": "照明",
+      "floor_zone": "夹层"
+    },
+    {
+      "id": "S-21",
+      "when": {
+        "ends": "接地.dxf",
+        "regex": "地下(夹层|一层|二层)"
+      },
+      "building": "地库",
+      "role": "防雷接地",
+      "floor_zone": "{1}"
+    },
+    {
+      "id": "S-22",
+      "when": {
+        "contains": [
+          "平时正式出图"
+        ]
+      },
+      "building": "地库",
+      "role": "电气综合",
+      "floor_zone": "全库（平时动力/照明/消防/弱电综合）"
+    },
+    {
+      "id": "S-23",
+      "when": {
+        "starts": "南区地下车库夹层消防"
+      },
+      "building": "地库",
+      "role": "消防电",
+      "floor_zone": "夹层"
+    },
+    {
+      "id": "S-24",
+      "when": {
+        "starts": "地下一层消防"
+      },
+      "building": "地库",
+      "role": "消防电",
+      "floor_zone": "地下一层"
+    },
+    {
+      "id": "S-25",
+      "when": {
+        "starts": "地下二层消防"
+      },
+      "building": "地库",
+      "role": "消防电",
+      "floor_zone": "地下二层"
+    },
+    {
+      "id": "S-26",
+      "when": {
+        "starts": "南区车库2017"
+      },
+      "building": "地库",
+      "role": "给排水/消防水",
+      "floor_zone": "全库（按室内综合管线调整）"
+    },
+    {
+      "id": "S-27",
+      "when": {
+        "starts": "南区车库人防"
+      },
+      "building": "地库",
+      "role": "给排水/消防水",
+      "floor_zone": "人防区"
+    },
+    {
+      "id": "S-28",
+      "when": {
+        "starts": "南区地下车库-B2P"
+      },
+      "building": "地库",
+      "role": "暖通空调",
+      "floor_zone": "B2P（人防通风）"
+    },
+    {
+      "id": "S-29",
+      "when": {
+        "starts": "地下锅炉房"
+      },
+      "building": "地库",
+      "role": "暖通空调",
+      "floor_zone": "锅炉房/冷冻机房"
+    }
+  ],
+  "when_help": {
+    "eq": "文件名全等",
+    "starts": "前缀匹配",
+    "ends": "后缀匹配",
+    "contains": "全部包含（字符串或数组）",
+    "any": "至少包含其一（数组）",
+    "regex": "正则 search 整文件名；捕获组可在 floor_zone 用 {1} {2} 引用",
+    "floor_from": "floor_zone 取数的正则（缺省沿用 when.regex 的捕获组）"
+  },
+  "takeoff": {
+    "note": "resolve 到 pod_parking_sheets.json 的 takeoff 段：每个单体下 groups 是算量引擎取图清单（role=按归类专业取，files=按文件名取），legend_n=每张照明图每块型的图例占位数。used_roles=本轮入算的 role（其余图幅只登记、不入算；可含只出设备表不出平面的单体）。",
+    "rule": "裙房与地库为逐层/分区独立出图，无标准层代表图；每张图幅复制系数 F=1.0，各层直接相加。",
+    "replication_factor": 1.0,
+    "legend_role": "照明",
+    "buildings": {
+      "1#裙房地上": {
+        "legend_n": 4,
+        "groups": {
+          "照明": {
+            "role": "照明"
+          },
+          "电力": {
+            "role": "电力"
+          },
+          "给排水": {
+            "files": [
+              "1楼给排水消防平面图-170825.dxf"
+            ]
+          },
+          "暖通": {
+            "files": [
+              "1商业-1P-AB.dxf",
+              "1商业-1P-CD.dxf",
+              "1商业-2P-AB.dxf",
+              "1商业-2P-CD.dxf",
+              "1商业-消防系统图.dxf",
+              "1商业-空调水管系统图.dxf"
+            ]
+          }
+        }
+      },
+      "地库": {
+        "legend_n": 12,
+        "groups": {
+          "照明": {
+            "role": "照明"
+          },
+          "电力": {
+            "files": [
+              "地下车库平时正式出图-11.24.dxf"
+            ]
+          },
+          "给排水": {
+            "files": [
+              "南区车库20170814(按室内综合管线调整).dxf",
+              "南区车库人防20170110(正式出图).dxf"
+            ]
+          },
+          "暖通": {
+            "files": [
+              "南区地下车库-B2P(20161018)BD.dxf",
+              "地下锅炉房、冷冻机房.dxf"
+            ]
+          }
+        }
+      }
+    },
+    "used_roles": {
+      "1#裙房地上": [
+        "照明",
+        "电力"
+      ],
+      "地库": [
+        "照明"
+      ],
+      "暖通设备表": [
+        "目录/设备表/详图"
+      ]
+    },
+    "legend_placeholders": {
+      "1#裙房地上": {
+        "per_block_type": 4,
+        "sheets": 4,
+        "basis": "每张照明图图例区每种块 1 个占位"
+      },
+      "地库": {
+        "per_block_type": 12,
+        "sheets": 3,
+        "basis": "每张照明图图例区每种块 4 个占位（3张×4）"
+      }
+    }
+  }
+}

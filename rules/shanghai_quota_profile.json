@@ -1,0 +1,190 @@
+{
+  "profile_id": "SH-MEP-2016-BASE",
+  "region": "上海市",
+  "region_code": "SH",
+  "calibration_project": {
+    "name": "（样板校准项目）综合机电分包工程",
+    "contract_date": "2019-05-26",
+    "contract_doc_date": "2019-04",
+    "employer": "（建设单位）",
+    "contractor": "（施工单位）",
+    "contract_total_incl_tax_cny": 13119897.23,
+    "entity_work_cny": 12635897.23,
+    "preliminary_fee_cny": 484000.0,
+    "vat_cny": 1083294.27,
+    "vat_rate": 0.09,
+    "contract_type": "总价包干（综合机电分包）",
+    "duration_calendar_days": 456,
+    "pricing_basis": "合同工程量清单 + 工程量计算规则及单价说明（包干单价，非直接套地区定额组价）",
+    "source_file": "总包合同（上册，协议书部分）.pdf"
+  },
+  "second_calibration_project": {
+    "name": "（样板项目）综合机电图纸包",
+    "tender_folder": "招标文件 / 招标图纸（业主招标平台下载）",
+    "tender_date": "2018-11-07",
+    "region": "上海市",
+    "owner": "（业主单位）",
+    "region_evidence": [
+      "2#楼.dwg 图签：业主单位；说明引用上海市 DGJ08 地方标准",
+      "1#楼-水图.zip 内会议纪要：项目专题会议纪要，地点上海",
+      "统一出图标准字体（*.stb / *.shx）"
+    ],
+    "budget_quota": "上海市安装工程预算定额（SH02-31-2016）",
+    "boq_standard": [
+      "GB50500-2013",
+      "GB50856-2013"
+    ],
+    "fee_rule": "SHT0-33-2016",
+    "vat_rate_at_tender": 0.1,
+    "vat_doc_at_tender": "沪建标定〔2018〕201号（2018-05-01 起建筑服务 11%→10%；2019-04-01 起按沪建标定〔2019〕176号降为 9%）",
+    "pricing_file": "(招标)招标文件.ZBJ（广联达专有招标工程文件，需在计价软件中导出清单/定额表）",
+    "drawing_stats": {
+      "total_entries_scanned": 818,
+      "dwg_count": 627,
+      "main_drawings_estimate": 309,
+      "dwg_versions": {
+        "AC1021": 363,
+        "AC1018": 165,
+        "AC1015": 93,
+        "AC1024": 5,
+        "AC1032": 1
+      },
+      "disciplines": {
+        "电气/消防报警": 404,
+        "暖通/动力": 78,
+        "给排水/消防水": 77,
+        "建筑底图/其他": 68
+      },
+      "inventory_file": "phase0/inventory.json"
+    },
+    "phase1_recommended_pilot": [
+      "2、3、8#楼修改的机电图纸-招标版201806/20180620_2#3#8#给排水（招投标）/2#楼给排水_t3.dwg",
+      "2、3、8#楼修改的机电图纸-招标版201806/20180620_2#3#8#给排水（招投标）/2#楼喷淋管道平面图_t3.dwg"
+    ]
+  },
+  "historical_quota_version": {
+    "applicable_for": "2017-06-01 起招标登记、2019年签约的上海项目（历史复核口径）",
+    "budget_quota": "上海市安装工程预算定额（SH02-31-2016）",
+    "budget_quota_issue_doc": "沪建标定〔2016〕1162号（2016-12-20 发布，2017-06-01 实施，废止2000版）",
+    "fee_rule": "上海市建设工程施工费用计算规则（SHT0-33-2016）",
+    "boq_standard": [
+      "GB50500-2013",
+      "GB50856-2013"
+    ],
+    "shanghai_boq_rule": "上海市建设工程工程量清单计价应用规则（沪建管〔2014〕872号）",
+    "tax_adjust_doc": "沪建标定〔2019〕176号（2019-04-01 起增值税税率 10%→9%）",
+    "vat_rate": 0.09,
+    "glodon_gqi_settings": {
+      "region": "上海",
+      "quota_library": "上海市安装工程预算定额2016",
+      "boq_library": "GB50856-2013",
+      "calculation_rule": "上海2016"
+    }
+  },
+  "current_quota_version": {
+    "applicable_for": "2026-01-01 起发布招标公告的上海项目（含国有资金投资强制清单计价）",
+    "budget_quota": "上海市安装工程预算定额（SH02-31-2016，2026体系表仍列为现行）",
+    "budget_quota_issue_doc": "沪建标定〔2016〕1162号；现行状态见沪建标定〔2026〕28号《上海市建设工程计价依据体系表》(2026)",
+    "fee_rule": "上海市建设工程施工费用计算规则（SHT0-33-2016）",
+    "boq_standard": [
+      "GB/T 50500-2024",
+      "GB/T 50856-2024"
+    ],
+    "shanghai_boq_rule": "上海市建设工程工程量清单计价应用规则（2025版，沪建标定〔2025〕521号，2026-01-01 施行）",
+    "transition_rule": "2026-01-01 前已发布招标公告或已签订合同的工程，按原招标文件或合同条款执行",
+    "vat_rate": 0.09,
+    "glodon_gqi_settings": {
+      "region": "上海",
+      "quota_library": "上海市安装工程预算定额2016",
+      "boq_library": "GB/T 50856-2024",
+      "calculation_rule": "上海2016 + 2024版清单计量标准"
+    }
+  },
+  "discipline_to_volume_map": {
+    "电气设备安装工程": {
+      "volume_code": "SH02-31(04)-2016",
+      "boq_appendix": "附录D 电气安装工程",
+      "priority": 1
+    },
+    "建筑智能化工程": {
+      "volume_code": "SH02-31(05)-2016",
+      "boq_appendix": "附录E 建筑智能化工程",
+      "priority": 3
+    },
+    "通风空调工程": {
+      "volume_code": "SH02-31(07)-2016",
+      "boq_appendix": "附录G 通风空调工程",
+      "priority": 1
+    },
+    "消防工程": {
+      "volume_code": "SH02-31(09)-2016",
+      "boq_appendix": "附录J 消防工程",
+      "priority": 2
+    },
+    "给排水、采暖、燃气工程": {
+      "volume_code": "SH02-31(10)-2016",
+      "boq_appendix": "附录K 给排水、采暖、燃气工程",
+      "priority": 1
+    },
+    "工业管道工程": {
+      "volume_code": "SH02-31(08)-2016",
+      "boq_appendix": "附录H 工业管道工程",
+      "priority": 4
+    },
+    "刷油、防腐蚀、绝热工程": {
+      "volume_code": "SH02-31(12)-2016",
+      "boq_appendix": "附录M 刷油、防腐蚀、绝热工程",
+      "priority": 4
+    },
+    "自动化控制装置及仪表安装工程": {
+      "volume_code": "SH02-31(06)-2016",
+      "boq_appendix": "附录F 自动化控制仪表安装工程",
+      "priority": 5
+    },
+    "通信设备及线路工程": {
+      "volume_code": "SH02-31(11)-2016",
+      "boq_appendix": "附录L 通信设备及线路工程",
+      "priority": 5
+    },
+    "机械设备安装工程": {
+      "volume_code": "SH02-31(01)-2016",
+      "boq_appendix": "附录A 机械设备安装工程",
+      "priority": 5
+    },
+    "热力设备安装工程": {
+      "volume_code": "SH02-31(02)-2016",
+      "boq_appendix": "附录B 热力设备安装工程",
+      "priority": 5
+    },
+    "静置设备与工艺金属结构制作安装工程": {
+      "volume_code": "SH02-31(03)-2016",
+      "boq_appendix": "附录C 静置设备与工艺金属结构制作安装工程",
+      "priority": 5
+    },
+    "电车供电网工程": {
+      "volume_code": "SH02-31(13)-2016",
+      "boq_appendix": null,
+      "priority": 9
+    }
+  },
+  "estimate_quota_2020": {
+    "note": "投资估算/概算阶段用，非施工图预算定额",
+    "volumes": [
+      "SH02-21(01)-2020 第一册 电气设备安装工程",
+      "SH02-21(02)-2020 第二册 建筑智能化工程",
+      "SH02-21(03)-2020 第三册 通风空调工程",
+      "SH02-21(04)-2020 第四册 消防工程",
+      "SH02-21(05)-2020 第五册 给排水、采暖、燃气及工业管道工程"
+    ]
+  },
+  "calibration_status": {
+    "level": "版本与口径已校准（文档级）",
+    "missing_for_numeric_calibration": [
+      "合同文件下册：(9)工程量计算规则及单价说明、(10)工程量清单",
+      "GQI 工程量汇总表（按专业/构件）",
+      "GBQ 计价文件（含已套定额子目与综合单价）",
+      "对应专业 CAD 图纸（DWG/DXF，含系统图与设计说明）",
+      "竣工结算书（用于验证包干清单口径与实际结算差异）"
+    ]
+  }
+}

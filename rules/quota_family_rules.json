@@ -1,0 +1,447 @@
+{
+  "profile": "SH02-31-2016",
+  "calibrated_on": "样板项目（2018-11 招标）",
+  "rule_count": 44,
+  "rules": [
+    {
+      "discipline": "给排水/消防水",
+      "pattern": "潜水排污泵|排污泵|给水泵|变频泵|消防泵|喷淋泵|稳压泵|潜水泵",
+      "volume": "第十册 给排水、采暖、燃气工程",
+      "quota_family": "泵类设备安装",
+      "quota_unit": "台",
+      "conversion": "1:1",
+      "rule_note": "按设计数量以台计，含支架、减震、接线；泵与电机分体安装按定额说明调整",
+      "confidence": "high"
+    },
+    {
+      "discipline": "给排水/消防水",
+      "pattern": "钢衬塑复合管|衬塑钢管|钢塑复合管|PPR|聚丙烯|硬聚氯乙烯|UPVC|PVC-U|镀锌钢管|焊接钢管|无缝钢管|球墨铸铁管|柔性接口铸铁",
+      "volume": "第十册 给排水、采暖、燃气工程",
+      "quota_family": "室内给水/排水管道安装（按材质、口径、连接方式分档）",
+      "quota_unit": "10m",
+      "conversion": "/10",
+      "rule_note": "按设计管道中心线长度计算，不扣除阀门、管件及附属构筑物所占长度",
+      "confidence": "high"
+    },
+    {
+      "discipline": "给排水/消防水",
+      "pattern": "截止阀|球阀|闸阀|蝶阀|止回阀|减压阀|电动阀|电磁阀|排气阀|倒流防止器|疏水器|泄压阀|水力控制阀|温控阀",
+      "volume": "第十册 给排水、采暖、燃气工程",
+      "quota_family": "阀门安装（按口径、连接方式分档）",
+      "quota_unit": "个",
+      "conversion": "1:1",
+      "rule_note": "按设计数量以个计，法兰阀门含法兰安装需核对定额是否已含",
+      "confidence": "high"
+    },
+    {
+      "discipline": "给排水/消防水",
+      "pattern": "防护密闭套管|防水套管|刚性套管|柔性套管|预埋套管|套管",
+      "volume": "第十册 给排水、采暖、燃气工程",
+      "quota_family": "套管制作安装",
+      "quota_unit": "个",
+      "conversion": "1:1",
+      "rule_note": "按设计数量以个计，区分刚性/柔性、穿墙/穿楼板",
+      "confidence": "high"
+    },
+    {
+      "discipline": "给排水/消防水",
+      "pattern": "地漏|通气帽|检查口|清扫口|雨水斗|防虫网",
+      "volume": "第十册 给排水、采暖、燃气工程",
+      "quota_family": "卫生器具及排水附件安装",
+      "quota_unit": "10组",
+      "conversion": "/10",
+      "rule_note": "按设计数量计，地漏按个/10组须核对当地定额单位",
+      "confidence": "medium"
+    },
+    {
+      "discipline": "给排水/消防水",
+      "pattern": "水表|热水表|压力表|温度计|流量计",
+      "volume": "第十册 给排水、采暖、燃气工程",
+      "quota_family": "仪表及水表安装",
+      "quota_unit": "个/组",
+      "conversion": "1:1",
+      "rule_note": "按设计数量计，含表前阀门是否另计需核对工作内容",
+      "confidence": "medium"
+    },
+    {
+      "discipline": "给排水/消防水",
+      "pattern": "软接头|可曲挠橡胶接头|波纹补偿器|伸缩节|除污器|过滤器|水箱|水池|集水井|化粪池|隔油池|阀门井",
+      "volume": "第十册 给排水、采暖、燃气工程",
+      "quota_family": "管道附件/设备器具安装",
+      "quota_unit": "个/台",
+      "conversion": "1:1",
+      "rule_note": "按设计数量计，按规格口径分档",
+      "confidence": "medium"
+    },
+    {
+      "discipline": "给排水/消防水",
+      "pattern": "支架|吊架|托架|管卡|型钢",
+      "volume": "第十册 给排水、采暖、燃气工程",
+      "quota_family": "管道支架制作安装",
+      "quota_unit": "100kg",
+      "conversion": "/100",
+      "rule_note": "按设计图示质量计算；清单若含在管道工作内容内则不重复计量",
+      "confidence": "medium"
+    },
+    {
+      "discipline": "给排水/消防水",
+      "pattern": "消火栓|消防箱|水带|水枪|喷淋|喷头|报警阀|水流指示器|末端试水|水泵接合器",
+      "volume": "第九册 消防工程",
+      "quota_family": "消防水系统组件安装",
+      "quota_unit": "套/个",
+      "conversion": "1:1",
+      "rule_note": "按设计数量计，消防水与给排水按第九册/第十册界线分开",
+      "confidence": "high"
+    },
+    {
+      "discipline": "给排水/消防水",
+      "pattern": "龙头|水龙头|活接头|管件|弯头|三通",
+      "volume": "第十册 给排水、采暖、燃气工程",
+      "quota_family": "卫生器具龙头/管件安装",
+      "quota_unit": "个/10组",
+      "conversion": "1:1",
+      "rule_note": "按设计数量计，管件通常含在管道定额内不另计",
+      "confidence": "medium"
+    },
+    {
+      "discipline": "电气",
+      "pattern": "接地端子箱|等电位端子箱|局部等电位",
+      "volume": "第四册 电气设备安装",
+      "quota_family": "接地/等电位端子箱安装",
+      "quota_unit": "个",
+      "conversion": "1:1",
+      "rule_note": "按设计数量以个计；甲供箱体仅计安装费须核对",
+      "confidence": "high"
+    },
+    {
+      "discipline": "电气",
+      "pattern": "接地钢板|接地干线|扁钢|圆钢|接闪带|避雷带|避雷针|引下线|防雷|接地极|测试卡",
+      "volume": "第四册 电气设备安装",
+      "quota_family": "防雷接地装置安装",
+      "quota_unit": "10m/个/处",
+      "conversion": "按项",
+      "rule_note": "接地扁钢按展开长度/10m，接地钢板按个，接地测试按处",
+      "confidence": "medium"
+    },
+    {
+      "discipline": "电气",
+      "pattern": "配电箱|控制箱|自切箱|电表箱|分线箱|照明箱|动力箱|接线箱|启动箱|双电源配电|电源自切|PTE|PFE|消防电梯电源|加压风机电源|排烟风机电源|卷帘门电源|手电动阀控制",
+      "volume": "第四册 电气设备安装",
+      "quota_family": "配电箱/控制箱安装（按半周长、安装方式分档）",
+      "quota_unit": "台",
+      "conversion": "1:1",
+      "rule_note": "按设计数量以台计；甲供箱体仅计安装费及槽钢基础，须区分供应/安装口径",
+      "confidence": "high"
+    },
+    {
+      "discipline": "电气",
+      "pattern": "^电缆|NG-A|YJV|YJY|WDZ[ABC]?-YJ|KVV|矿物绝缘|耐火电缆|低烟无卤电缆",
+      "volume": "第四册 电气设备安装",
+      "quota_family": "电缆敷设（按截面、敷设方式分档）",
+      "quota_unit": "100m",
+      "conversion": "/100",
+      "rule_note": "按设计图示路径长度 + 预留长度 + 波形增加系数(2.5%)计算；另计电缆头",
+      "confidence": "high"
+    },
+    {
+      "discipline": "电气",
+      "pattern": "管内穿线|^电线|WDZ[CN]*-?BV|BV[- ]|BVR|BLX|BX[- ]|接地线的?BV",
+      "volume": "第四册 电气设备安装",
+      "quota_family": "管内穿线（按导线截面分档）",
+      "quota_unit": "100m",
+      "conversion": "/100",
+      "rule_note": "按设计图示线路长度计算，含预留长度（箱柜半周长、出线口预留等）",
+      "confidence": "high"
+    },
+    {
+      "discipline": "电气",
+      "pattern": "电缆头|终端头|中间头|防火封堵",
+      "volume": "第四册 电气设备安装",
+      "quota_family": "电缆头制作安装/防火封堵",
+      "quota_unit": "个/处",
+      "conversion": "1:1",
+      "rule_note": "按电缆截面分档；防火封堵按处或 m³ 另核",
+      "confidence": "medium"
+    },
+    {
+      "discipline": "电气",
+      "pattern": "塑料电线管|PC-?\\d|PVC-?\\d|JDG|KBG|钢管\\s*SC|钢管\\s*RC|SC-?\\d|RC-?\\d|电线管路|镀锌钢管.*电线|焊接钢管.*电线",
+      "volume": "第四册 电气设备安装",
+      "quota_family": "配管敷设（按材质、管径、敷设方式分档）",
+      "quota_unit": "100m",
+      "conversion": "/100",
+      "rule_note": "按设计图示中心线长度计算，不扣除管件、接线盒所占长度",
+      "confidence": "high"
+    },
+    {
+      "discipline": "电气",
+      "pattern": "桥架|线槽|托盘|梯架|金属槽",
+      "volume": "第四册 电气设备安装",
+      "quota_family": "电缆桥架/线槽安装（按宽×高分档）",
+      "quota_unit": "10m",
+      "conversion": "/10",
+      "rule_note": "按设计图示中心线长度计算；含弯头、三通、支架是否另计须核对",
+      "confidence": "high"
+    },
+    {
+      "discipline": "电气",
+      "pattern": "荧光灯|节能灯|吸顶灯|壁灯|应急灯|疏散指示|出口指示|安全出口|楼层显示灯|航空障碍灯|疏散标志灯|隔爆灯|平灯座|灯槽|双头灯|灯座|信号指示灯箱|标志灯|排风扇|灯具|照明灯|筒灯|射灯|格栅灯",
+      "volume": "第四册 电气设备安装",
+      "quota_family": "照明灯具安装（按灯具类型分档）",
+      "quota_unit": "10套",
+      "conversion": "/10",
+      "rule_note": "按设计数量以套计；应急/疏散灯按消防或电气册口径核对",
+      "confidence": "high"
+    },
+    {
+      "discipline": "电气",
+      "pattern": "开关|插座|接线盒|灯头盒|开关盒|插座盒",
+      "volume": "第四册 电气设备安装",
+      "quota_family": "开关插座及接线盒安装",
+      "quota_unit": "10套",
+      "conversion": "/10",
+      "rule_note": "按设计数量计，接线盒按个/10个核对当地定额单位",
+      "confidence": "high"
+    },
+    {
+      "discipline": "电气",
+      "pattern": "型钢支架|普通支架|支吊架|槽钢基础",
+      "volume": "第四册 电气设备安装",
+      "quota_family": "铁构件/支架制作安装",
+      "quota_unit": "100kg",
+      "conversion": "/100",
+      "rule_note": "按图示质量计算，含除锈刷油按第十二册另计或含在定额内",
+      "confidence": "medium"
+    },
+    {
+      "discipline": "电气",
+      "pattern": "熔断器|按钮|战时电话|报警按钮|信号按钮|电话",
+      "volume": "第四册 电气设备安装",
+      "quota_family": "电气附件及按钮/电话安装",
+      "quota_unit": "个/只",
+      "conversion": "1:1",
+      "rule_note": "按设计数量计，须区分强电/弱电归属",
+      "confidence": "medium"
+    },
+    {
+      "discipline": "电气",
+      "pattern": "系统调试|调试|送电|试运行|防火封堵",
+      "volume": "第四册 电气设备安装",
+      "quota_family": "电气系统调试/封堵",
+      "quota_unit": "系统/处",
+      "conversion": "1:1",
+      "rule_note": "按系统或回路计，须按设计说明及当地定额计取系数",
+      "confidence": "low"
+    },
+    {
+      "discipline": "暖通空调",
+      "pattern": "镀锌钢板.*风管|风管.*镀锌钢板|矩形风管|圆形风管|螺旋风管|风管.*制作安装|不锈钢风管|复合风管",
+      "volume": "第七册 通风空调工程",
+      "quota_family": "风管制作安装（按材质、形状、边长/直径分档）",
+      "quota_unit": "10m²",
+      "conversion": "展开面积/10",
+      "rule_note": "按设计图示周长×长度以展开面积计算，不扣除检查孔、测定孔、送吸风口所占面积",
+      "confidence": "high"
+    },
+    {
+      "discipline": "暖通空调",
+      "pattern": "风口|格栅风口|散流器|百叶|送风口|回风口|排风口|风帽",
+      "volume": "第七册 通风空调工程",
+      "quota_family": "风口安装（按类型、规格分档）",
+      "quota_unit": "个",
+      "conversion": "1:1",
+      "rule_note": "按设计数量以个计，与风管展开面积不重复扣除",
+      "confidence": "high"
+    },
+    {
+      "discipline": "暖通空调",
+      "pattern": "风阀|调节阀|防火阀|排烟阀|止回风阀|蝶阀|风量调节|多叶|密闭阀|斜插板阀",
+      "volume": "第七册 通风空调工程",
+      "quota_family": "通风阀门安装（按类型、规格分档）",
+      "quota_unit": "个",
+      "conversion": "1:1",
+      "rule_note": "按设计数量以个计；阀门与风管连接法兰是否另计须核对",
+      "confidence": "high"
+    },
+    {
+      "discipline": "暖通空调",
+      "pattern": "风机|离心风机|混流风机|轴流风机|排风机|送风机|风机箱|屋顶风机|正压送风",
+      "volume": "第七册 通风空调工程",
+      "quota_family": "通风机安装（按类型、型号分档）",
+      "quota_unit": "台",
+      "conversion": "1:1",
+      "rule_note": "按设计数量以台计，含减震/支架是否另计须核对",
+      "confidence": "high"
+    },
+    {
+      "discipline": "暖通空调",
+      "pattern": "消声器|消声静压箱|静压箱|阻抗复合|消声弯头|风管软接头|软接",
+      "volume": "第七册 通风空调工程",
+      "quota_family": "消声器/静压箱/软接头",
+      "quota_unit": "个",
+      "conversion": "1:1",
+      "rule_note": "按设计数量计，按规格尺寸分档",
+      "confidence": "medium"
+    },
+    {
+      "discipline": "暖通空调",
+      "pattern": "空调箱|新风机组|组合式空调|风机盘管|变风量箱|VAV|单元式空调|机房精密空调|多联机|室内机|室外机|冷却塔|冷水机组|热泵",
+      "volume": "第七册 通风空调工程",
+      "quota_family": "空调设备安装（按类型、制冷量/风量分档）",
+      "quota_unit": "台",
+      "conversion": "1:1",
+      "rule_note": "按设计数量以台计，设备本体多为甲供时仅计安装费",
+      "confidence": "high"
+    },
+    {
+      "discipline": "暖通空调",
+      "pattern": "镀锌钢管|无缝钢管|焊接钢管|空调水管|冷冻水管|冷却水管|凝结水管|热水管|管道",
+      "volume": "第十册 给排水、采暖、燃气工程",
+      "quota_family": "空调水管道安装（按材质、口径、连接方式分档）",
+      "quota_unit": "10m",
+      "conversion": "/10",
+      "rule_note": "按中心线长度计算，不扣阀门管件；与第八册工业管道界线按设计压力/用途判定",
+      "confidence": "high"
+    },
+    {
+      "discipline": "暖通空调",
+      "pattern": "闸阀|截止阀|球阀|蝶阀|止回阀|电动阀|过滤器|除污器|橡胶软接头|补水阀|泄水阀|平衡阀|压力表|温度计",
+      "volume": "第十册 给排水、采暖、燃气工程",
+      "quota_family": "空调水阀门及附件安装",
+      "quota_unit": "个",
+      "conversion": "1:1",
+      "rule_note": "按设计数量计，按口径分档",
+      "confidence": "high"
+    },
+    {
+      "discipline": "暖通空调",
+      "pattern": "支架|吊架|型钢|槽钢|风管支吊架",
+      "volume": "第七册 通风空调工程",
+      "quota_family": "风管/设备支吊架制作安装",
+      "quota_unit": "100kg",
+      "conversion": "/100",
+      "rule_note": "按图示质量计算；风管支架有时按风管定额含量包含，须核对",
+      "confidence": "medium"
+    },
+    {
+      "discipline": "暖通空调",
+      "pattern": "水泵|自动加药装置|水处理|软化水|定压补水|分集水器",
+      "volume": "第七册 通风空调工程",
+      "quota_family": "空调水设备/水泵安装",
+      "quota_unit": "台",
+      "conversion": "1:1",
+      "rule_note": "按设计数量以台计，含支架减振需核对定额内容",
+      "confidence": "medium"
+    },
+    {
+      "discipline": "暖通空调",
+      "pattern": "传感器|流量计|压差|温度|压力表|液位计",
+      "volume": "第六册 自动化仪表工程",
+      "quota_family": "仪表及传感器安装",
+      "quota_unit": "台/只",
+      "conversion": "1:1",
+      "rule_note": "按设计数量计，标定与校验按定额说明另计",
+      "confidence": "medium"
+    },
+    {
+      "discipline": "暖通空调",
+      "pattern": "活接头|内外.*接头|泻爆膜片|^AG|D\\d{3}",
+      "volume": "第七册 通风空调工程",
+      "quota_family": "通风空调部件/管件安装（按规格）",
+      "quota_unit": "个",
+      "conversion": "1:1",
+      "rule_note": "按设计数量计，须核对图例确认 AG 代号对应构件",
+      "confidence": "low"
+    },
+    {
+      "discipline": "暖通空调",
+      "pattern": "系统调试|调试|试运行|风量测定",
+      "volume": "第七册 通风空调工程",
+      "quota_family": "通风空调系统调试",
+      "quota_unit": "系统",
+      "conversion": "1:1",
+      "rule_note": "按系统计，含风量/水量平衡调试，按当地定额系数调整",
+      "confidence": "low"
+    },
+    {
+      "discipline": "暖通空调",
+      "pattern": "保温|绝热|橡塑|离心玻璃棉|刷油|防腐|防潮层|保护层",
+      "volume": "第十二册 刷油、防腐蚀、绝热工程",
+      "quota_family": "管道/设备保温、刷油、防腐",
+      "quota_unit": "10m³/10m²",
+      "conversion": "按项",
+      "rule_note": "按设计保温层体积或表面积计算，区分管道与设备",
+      "confidence": "medium"
+    },
+    {
+      "discipline": "弱电智能化",
+      "pattern": "桥架|线槽|防火桥架|托盘|金属槽",
+      "volume": "第五册 建筑智能化工程",
+      "quota_family": "弱电线槽/桥架安装",
+      "quota_unit": "10m",
+      "conversion": "/10",
+      "rule_note": "按中心线长度计算；弱电与强电桥架分开计量",
+      "confidence": "high"
+    },
+    {
+      "discipline": "弱电智能化",
+      "pattern": "支架|吊架|型钢",
+      "volume": "第五册 建筑智能化工程",
+      "quota_family": "弱电支架制作安装",
+      "quota_unit": "100kg",
+      "conversion": "/100",
+      "rule_note": "按图示质量计算",
+      "confidence": "medium"
+    },
+    {
+      "discipline": "弱电智能化",
+      "pattern": ".*",
+      "volume": "第五册 建筑智能化工程",
+      "quota_family": "智能化设备及线缆安装（按子系统分档）",
+      "quota_unit": "台/个/100m",
+      "conversion": "按项",
+      "rule_note": "需按子系统（综合布线/监控/门禁/背景音乐）细分具体子目",
+      "confidence": "low"
+    },
+    {
+      "discipline": "消防电",
+      "pattern": "桥架|线槽|防火桥架|托盘|金属槽",
+      "volume": "第九册 消防工程",
+      "quota_family": "消防电缆桥架/线槽安装",
+      "quota_unit": "10m",
+      "conversion": "/10",
+      "rule_note": "按设计中心线长度计算",
+      "confidence": "high"
+    },
+    {
+      "discipline": "消防电",
+      "pattern": "支架|吊架|型钢",
+      "volume": "第九册 消防工程",
+      "quota_family": "消防支架制作安装",
+      "quota_unit": "100kg",
+      "conversion": "/100",
+      "rule_note": "按图示质量计算",
+      "confidence": "medium"
+    },
+    {
+      "discipline": "消防电",
+      "pattern": "探测器|感烟|感温|报警按钮|声光报警|扬声器|模块|火灾显示盘|消防电话|消防广播|手报|输入模块|输出模块|隔离器",
+      "volume": "第九册 消防工程",
+      "quota_family": "火灾自动报警设备安装（按设备类型分档）",
+      "quota_unit": "只/台",
+      "conversion": "1:1",
+      "rule_note": "按设计数量计，含底座安装与调试是否另计须核对",
+      "confidence": "high"
+    },
+    {
+      "discipline": "消防电",
+      "pattern": ".*",
+      "volume": "第九册 消防工程",
+      "quota_family": "消防电系统组件及调试（按子系统分档）",
+      "quota_unit": "台/个/系统",
+      "conversion": "按项",
+      "rule_note": "需按具体消防子系统细分定额子目",
+      "confidence": "low"
+    }
+  ]
+}
