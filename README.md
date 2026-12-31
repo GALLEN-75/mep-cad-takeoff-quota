@@ -4,10 +4,11 @@
 
 ## 0. 安装与分发
 
-> **GitHub Release 下载（v1.0.2）**：<https://github.com/GALLEN-75/mep-cad-takeoff-quota/releases/tag/v1.0.2>
-> 附件：`mep-cad-takeoff-quota-v1.0.2.zip`（完整包，27.17 MB）、`mep-cad-takeoff-quota-v1.0.2-lite.zip`（精简包，0.29 MB）。
-> 精简包补运行时也可直接指定 Release 的完整包 URL：
-> `python scripts/bootstrap.py --fetch-runtime https://github.com/GALLEN-75/mep-cad-takeoff-quota/releases/download/v1.0.2/mep-cad-takeoff-quota-v1.0.2.zip --install --offline`
+> **下载地址（v1.0.2）**
+> - 发布页（国内访问快，含两个包）：<https://mechanical-cad-takeoff.app.workbuddy.host/?sharecode=I6WXN5BLJZ>
+> - GitHub Release：<https://github.com/GALLEN-75/mep-cad-takeoff-quota/releases/tag/v1.0.2>（附件 `mep-cad-takeoff-quota-v1.0.2.zip` 完整包 / `mep-cad-takeoff-quota-v1.0.2-lite.zip` 精简包）
+> - 精简包补运行时：默认从发布页自动发现完整包；也可直接指定 GitHub Release 完整包 URL：
+>   `python scripts/bootstrap.py --fetch-runtime https://github.com/GALLEN-75/mep-cad-takeoff-quota/releases/download/v1.0.2/mep-cad-takeoff-quota-v1.0.2.zip --install --offline`
 
 **压缩包解压即用**，无安装程序、不写注册表。两种包按用途选：
 
