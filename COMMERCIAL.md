@@ -62,6 +62,6 @@
 ## 四、联系
 
 - GitHub Issue：<https://github.com/GALLEN-75/mep-cad-takeoff-quota/issues>
-- 微信：【待填】
-- 邮箱：【待填】
+- 微信：lixiao809433
+- 邮箱：lixiao6684@126.com
 - 在线发布页：<https://mechanical-cad-takeoff.app.workbuddy.host/?sharecode=I6WXN5BLJZ>
