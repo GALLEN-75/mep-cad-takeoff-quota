@@ -7,12 +7,12 @@
 > **下载地址（v1.0.2）**
 > - 发布页（国内访问快，含两个包）：<https://mechanical-cad-takeoff.app.workbuddy.host/?sharecode=I6WXN5BLJZ>
 > - GitHub Release：<https://github.com/GALLEN-75/mep-cad-takeoff-quota/releases/tag/v1.0.2>（附件 `mep-cad-takeoff-quota-v1.0.2.zip` 完整包 / `mep-cad-takeoff-quota-v1.0.2-lite.zip` 精简包）
-> - 专业版（付费，含价格对比与版本矩阵）：<https://mep-cad-takeoff-pro.app.workbuddy.host/?sharecode=NSE23LKRJ4>
+> - 专业版（付费，含价格对比与版本矩阵）：<https://mep-cad-takeoff-pro.app.workbuddy.host/?sharecode=NSE23LKRJ4>（平台内购买未开通前走**微信预约**：加微信 `lixiao809433` 备注「专业版」，锁定首发 ¥199，30 天后恢复 ¥299）
 > - 精简包补运行时：默认从发布页自动发现完整包；也可直接指定 GitHub Release 完整包 URL：
 >   `python scripts/bootstrap.py --fetch-runtime https://github.com/GALLEN-75/mep-cad-takeoff-quota/releases/download/v1.0.2/mep-cad-takeoff-quota-v1.0.2.zip --install --offline`
 
 > **许可与商业合作**：技能本体个人与非商业用途免费（详见 `LICENSE`）；企业内部批量使用、对外提供收费服务、二次分发需取得商业授权。企业定制 / 单项目顾问 / 培训与陪跑见 `COMMERCIAL.md`（参考区间：定制 ¥8,000–30,000 起、单项目顾问 ¥3,000–20,000 / 项目、培训 ¥1,500–3,000 / 人·期）。商务联系：微信 lixiao809433 / 邮箱 lixiao6684@126.com / [GitHub Issue](https://github.com/GALLEN-75/mep-cad-takeoff-quota/issues)。
-> 专业版（付费，含商业使用授权与托管运行）价格对比：<https://mep-cad-takeoff-pro.app.workbuddy.host/?sharecode=NSE23LKRJ4>
+> 专业版（付费，含商业使用授权与托管运行）价格对比：<https://mep-cad-takeoff-pro.app.workbuddy.host/?sharecode=NSE23LKRJ4>；平台内购买未开通前走**微信预约**（`lixiao809433`，备注「专业版」）。
 
 **压缩包解压即用**，无安装程序、不写注册表。两种包按用途选：
 
