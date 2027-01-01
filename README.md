@@ -10,6 +10,8 @@
 > - 精简包补运行时：默认从发布页自动发现完整包；也可直接指定 GitHub Release 完整包 URL：
 >   `python scripts/bootstrap.py --fetch-runtime https://github.com/GALLEN-75/mep-cad-takeoff-quota/releases/download/v1.0.2/mep-cad-takeoff-quota-v1.0.2.zip --install --offline`
 
+> **许可与商业合作**：技能本体个人与非商业用途免费（详见 `LICENSE`）；企业内部批量使用、对外提供收费服务、二次分发需取得商业授权。企业定制 / 单项目顾问 / 培训与陪跑见 `COMMERCIAL.md`（参考区间：定制 ¥8,000–30,000 起、单项目顾问 ¥3,000–20,000 / 项目、培训 ¥1,500–3,000 / 人·期）。商务联系：微信【待填】 / 邮箱【待填】 / [GitHub Issue](https://github.com/GALLEN-75/mep-cad-takeoff-quota/issues)。
+
 **压缩包解压即用**，无安装程序、不写注册表。两种包按用途选：
 
 | 包 | 大小 | 用途 |
