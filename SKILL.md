@@ -262,3 +262,10 @@ python scripts/jgcalc.py legend learn <hvac_legend_map.json>   # 新项目图例
 ## 依赖
 
 `requirements.txt`：`ezdxf 1.4.5`、`openpyxl 3.1.4`、`xlrd 2.0.2`（另含 numpy / fontTools / pyparsing / typing_extensions / et_xmlfile）。`bin/dwg2dxf.exe`（LibreDWG 0.15 win64）及随附 DLL 已随技能包分发；离线 wheel 在 `wheels/`（cp313，Python 3.13）。缺依赖时 `python scripts/bootstrap.py --install --offline`（联网则去掉 `--offline`）。`bootstrap.py` 自检项：Python ≥3.10、三个依赖、dwg2dxf、规则/模板/离线包完整性。
+
+## 许可与商业合作
+
+- 个人学习、教学、非营利、个人非商业项目**免费**；企业内部批量生产使用、对外提供收费服务、二次分发需取得商业授权。条款见技能目录 `LICENSE`。
+- 企业定制（地区包 / 企业规则与模板 / 私有部署）、单项目顾问、培训与陪跑见 `COMMERCIAL.md`。
+- 本项目输出为**辅助复核成果**，不替代注册造价工程师签章，不替代广联达 GQI / GBQ 等正式计量计价成果；使用者自行复核并承担专业责任。
+- 第三方组件：`bin/` 下 LibreDWG（GPL-3.0）；`wheels/` 内各包遵循各自开源许可。
